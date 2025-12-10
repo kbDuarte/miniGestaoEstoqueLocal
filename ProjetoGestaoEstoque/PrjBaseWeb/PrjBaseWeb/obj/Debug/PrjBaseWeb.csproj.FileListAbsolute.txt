@@ -1,0 +1,35 @@
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll.config
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.pdb
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.AssemblyReference.cache
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.CoreCompileInputs.cache
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.dll
+D:\Projeto Semi acadado Calculadora Manha SI\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.pdb
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll.config
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.pdb
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.AssemblyReference.cache
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.CoreCompileInputs.cache
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.dll
+G:\Rangel\Programação para Servidores 2025\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.pdb
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll.config
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.pdb
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.dll
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.pdb
+C:\Users\unisanta\Downloads\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.AssemblyReference.cache
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll.config
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.pdb
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.AssemblyReference.cache
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.CoreCompileInputs.cache
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.dll
+G:\Rangel\Programação para Servidores 2025\NoiteSegunda\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.pdb
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll.config
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.dll
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\bin\PrjCalculadoraWeb.pdb
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.AssemblyReference.cache
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjBaseWeb.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.dll
+C:\Users\unisanta\Documents\PrjBaseWeb\PrjBaseWeb\obj\Debug\PrjCalculadoraWeb.pdb
